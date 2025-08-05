@@ -1,0 +1,26 @@
+{
+    
+"friends" : [
+    {
+    "name" : "Jon",
+    "age" : 25
+ },
+
+{
+    "name" : "Tom",
+    "age" : 23
+}
+],
+
+"students" : [
+    {
+    "name" : "Jon",
+    "age" : 25
+ },
+
+{
+    "name" : "Tom",
+    "age" : 23
+}
+]
+}

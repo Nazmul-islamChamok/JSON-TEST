@@ -1,0 +1,43 @@
+{
+    
+"students" : [
+    {
+    "name" : "Najmul Islam",
+    "middleName" : null,
+    "age" : 22,
+    "cgpa" : 3.98,
+    "isRegistered" : true,
+    "languages" : ["Bengali","Hindi","English"],
+    "friends" : [
+        {
+            "name" : "Anar",
+            "age" : 25
+        },
+        {
+            "name" : "Ruhul",
+            "age" : 28
+        }
+    ]
+},
+
+{
+    "name" : "Rabeya",
+    "middleName" : null,
+    "age" : 26,
+    "cgpa" : 3.54,
+    "isRegistered" : false,
+    "languages" : ["Bengali","Hindi","English","Finnish"],
+    "friends" : [
+        {
+            "name" : "Rasel",
+            "age" : 29
+        },
+        {
+            "name" : "Mohin",
+            "age" : 27
+        }
+    ]
+}
+]
+
+}
